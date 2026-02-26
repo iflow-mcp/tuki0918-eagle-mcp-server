@@ -194,7 +194,7 @@ def register_item_tools(mcp: FastMCP):
     @mcp.tool(
         tags={"Item", "disabled"},
         meta={"reference": "https://api.eagle.cool/item/add-bookmark"},
-        enabled=False,
+        
     )
     async def add_bookmark(
         url: Annotated[str, Field(description="The URL of the bookmark to be added")],
@@ -256,7 +256,7 @@ def register_item_tools(mcp: FastMCP):
     @mcp.tool(
         tags={"Item", "disabled"},
         meta={"reference": "https://api.eagle.cool/item/thumbnail"},
-        enabled=False,
+        
     )
     async def get_item_thumbnail(
         item_id: Annotated[str, Field(description="ID of the file")],
@@ -352,7 +352,7 @@ def register_item_tools(mcp: FastMCP):
     @mcp.tool(
         tags={"Item", "disabled"},
         meta={"reference": "https://api.eagle.cool/item/refresh-palette"},
-        enabled=False,
+        
     )
     async def refresh_item_palette(
         item_id: Annotated[str, Field(description="The item's ID")],
@@ -372,7 +372,7 @@ def register_item_tools(mcp: FastMCP):
     @mcp.tool(
         tags={"Item", "disabled"},
         meta={"reference": "https://api.eagle.cool/item/refresh-thumbnail"},
-        enabled=False,
+        
     )
     async def refresh_item_thumbnail(
         item_id: Annotated[str, Field(description="The item's ID")],

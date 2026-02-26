@@ -1,9 +1,9 @@
 [project]
-name = "eagle-mcp-server"
+name = "iflow-mcp_tuki0918-eagle-mcp-server"
 version = "0.1.0"
 description = "An MCP server for Eagle"
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.11"
 dependencies = [
     "fastmcp>=2.12.4",
     "httpx>=0.28.1",

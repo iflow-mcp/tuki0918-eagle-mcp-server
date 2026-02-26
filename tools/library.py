@@ -26,7 +26,7 @@ def register_library_tools(mcp: FastMCP):
     @mcp.tool(
         tags={"Library", "disabled"},
         meta={"reference": "https://api.eagle.cool/library/history"},
-        enabled=False,
+        
     )
     async def get_library_history():
         """
@@ -40,7 +40,7 @@ def register_library_tools(mcp: FastMCP):
     @mcp.tool(
         tags={"Library", "disabled"},
         meta={"reference": "https://api.eagle.cool/library/switch"},
-        enabled=False,
+        
     )
     async def switch_library(
         library_path: Annotated[str, Field(description="The path of the library")],
@@ -60,7 +60,7 @@ def register_library_tools(mcp: FastMCP):
     @mcp.tool(
         tags={"Library", "disabled"},
         meta={"reference": "https://api.eagle.cool/library/icon"},
-        enabled=False,
+        
     )
     async def get_library_icon(
         library_path: Annotated[str, Field(description="The path of the library")],

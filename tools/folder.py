@@ -35,7 +35,7 @@ def register_folder_tools(mcp: FastMCP):
     @mcp.tool(
         tags={"Folder", "disabled"},
         meta={"reference": "https://api.eagle.cool/folder/rename"},
-        enabled=False,
+        
     )
     async def rename_folder(
         folder_id: Annotated[str, Field(description="The folder's ID")],
@@ -110,7 +110,7 @@ def register_folder_tools(mcp: FastMCP):
     @mcp.tool(
         tags={"Folder", "disabled"},
         meta={"reference": "https://api.eagle.cool/folder/list-recent"},
-        enabled=False,
+        
     )
     async def get_folder_list_recent():
         """
